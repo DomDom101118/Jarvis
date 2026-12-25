@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-25T19:42:43+00:00",
+ "updated": "2026-12-25T23:52:09+00:00",
  "items": [
+  {
+   "title": "Weihnachtsbrände: Gefährliche Kerzen - Zwei Feuerwehreinsätze an den Feiertagen",
+   "source": "MeinBezirk.at",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMVVMRzl0UmVvc2liVEN5Z2lOdFFLcDNIWXo5Qm9kSVExdWVYb1RFLWdIOG1tcG9pOS1NUmdiMzVFUFBVUEg1Z09lRExBaFpOZDBzV3JEYjNxVms3VXR4LUdILUlBTmh6aWNGNXM2c21Va2lZZ1pqdkVIYy1ya0FHX0UwdDdSTTRCSmJCN2RVLTNVUHdLa0ctREkzaG96T2xnczV6R0ZTeUFjOFE4VWxmbUt5S2NDS2dmclNPdg?oc=5",
+   "topic": "Chronik"
+  },
+  {
+   "title": "Hilfe und Beratung zu den Feiertagen",
+   "source": "steiermark.ORF.at",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrSWRUMWV1SWowUXNTbkJMYnk5OTBWcWlQc3hWaXpwNmdoN2NhV0RTa2IzaTFQZlhWMkFtUGRJYzg2U3IyWHYwbDNHZUZzVldHLVNjbQ?oc=5",
+   "topic": "Graz"
+  },
+  {
+   "title": "Steiermark heute vom 25.12.2026",
+   "source": "ORF ON",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OekVXWjQ2QWczUy0tMmctVDhabWctT1NHZ2pzbEwxZzhPb0lPdndaWlBGclkydS0zSjZjQzRZOVl5LU42VjAyUkc5ZEZIcmg0cUljT0s0M2JxUC01ZDAzT1AzUjlzdWhTLTlGMENFbw?oc=5",
+   "topic": "Graz"
+  },
   {
    "title": "Steiermark",
    "source": "5 Minuten",
@@ -26,27 +44,9 @@
    "topic": "Wetter"
   },
   {
-   "title": "Steiermark heute vom 25.12.2026",
-   "source": "ORF ON",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OekVXWjQ2QWczUy0tMmctVDhabWctT1NHZ2pzbEwxZzhPb0lPdndaWlBGclkydS0zSjZjQzRZOVl5LU42VjAyUkc5ZEZIcmg0cUljT0s0M2JxUC01ZDAzT1AzUjlzdWhTLTlGMENFbw?oc=5",
-   "topic": "Graz"
-  },
-  {
-   "title": "Mit Auto in die eiskalte Mürz gestürzt",
-   "source": "steiermark.ORF.at",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iQ3l5VU9mVTBjTmRYSnAtNDJuNEp1dzlYMWQxeERQbEhfSThnR2NLOTdpLUtVTkloWEcxZUtWWG9CdG1EYjNCRm9tazlnSmhBWjNLNw?oc=5",
-   "topic": "Graz"
-  },
-  {
-   "title": "18 „Christkinder“ in steirischen Landeskrankenhäusern geboren",
-   "source": "Kleine Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVVYxazFLNlB4SmJxTUlXWTUxWVRLalFSVnJ0alV6aWRfeWFaU0NjNEZ3MG9teExScjVGYlc5ZE9qTzlEb0hjNGMwajJaNGh3bEZlNWVXa0tSazFUNG9PSUJPUm1VRFJwNjZWYzQ0dlN5YXRqWWtmaUZiVV9GR2kxYXBRMXlpdXpLOUItaWhuN05WZUVhRDhSNkN1dHVUVm52MWM5MWpOY2hvUQ?oc=5",
-   "topic": "Graz"
-  },
-  {
-   "title": "Lokal aus Rovinj kommt nach Graz: Heute eröffnet neue Weinbar in der Innenstadt",
-   "source": "Der Grazer",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQjVxbk1RMjhsVHBWemw3Xy1lTFF5VjdMSHU4Zi1aaDdNMV9rdHpyYzdTMkRxcHpJSTdxU3lCNGxlVUdxRTdtNGN2MTFhWDNENlNQblY2Z1ZuV2ZiOTM2LUZqUFI5ajZoV0JScWlWaTVPdmduaDczTUZtTndRNWJQZGFVeEpaUTNPeml3MUtn?oc=5",
+   "title": "Experte: Einige steirische LKH als Gesundheitszentren",
+   "source": "MSN",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWEwTU90dU53b2FjQ19wWlFPWHZwZ1RrSUZuX1JCSmpTNGJGZHpyYUJkLVNzc2dvSnFlZFVUd3pIazNnZnlSem1tUy1peWFfa1d5UmpOZmxzckFhVEZrOTY0ZmU1eTdmblZFQlJCQ2lpRHdsZ0c4OUp0dWFMYUM3Y24tMDVOMThQV1ZvVlZRcVZIZUdvRDl0SWpkLTgxX3p3Y1hCQThQTjJhMUk?oc=5",
    "topic": "Graz"
   }
  ]
